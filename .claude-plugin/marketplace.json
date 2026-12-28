@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "day-trader-skill",
+  "name": "muruga-day-trader-skill",
   "description": "The Day Trader skill pack for Claude: the Trader skill v2",
   "owner": {
     "name": "Jake Schincariol",
